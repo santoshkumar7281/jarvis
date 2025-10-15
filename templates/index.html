@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jarvis — Web Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">Jarvis</div>
+      <p class="tag">Your friendly assistant</p>
+      <div class="controls">
+        <label class="switch"><input id="voiceToggle" type="checkbox" checked><span>Voice</span></label>
+        <label class="switch"><input id="liveToggle" type="checkbox"><span>Live</span></label>
+        <button id="stopBtn" class="btn small">Stop</button>
+        <button id="clearBtn" class="btn small">Clear</button>
+      </div>
+      <footer class="credits">Local • Beautiful UI</footer>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <h1>Jarvis</h1>
+        <p class="subtitle">Ask anything. Use mic or type.</p>
+      </header>
+
+      <section id="chat" class="chat">
+        <!-- messages go here -->
+      </section>
+
+      <form id="inputForm" class="composer">
+        <button id="micBtn" type="button" class="mic">🎤</button>
+        <input id="messageInput" autocomplete="off" placeholder="Say or type a message..." />
+        <button id="sendBtn" class="btn primary">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
